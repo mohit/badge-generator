@@ -65,7 +65,8 @@ class BadgeCLI {
   }
 
   async saveConfig() {
-    await fs.writeFile(CONFIG_FILE, JSON.stringify(this.config, null, 2));
+    await fs.writeFile(CONFIG_FILE, JSON.stringify(this.config, null, 2), { mode: 0o600 });
+    await fs.chmod(CONFIG_FILE, 0o600);
   }
 
   requireApiKey() {
