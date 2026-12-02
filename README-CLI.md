@@ -77,6 +77,8 @@ node cli/badge-cli.js config --base-url "https://your-instance.com"
 node cli/badge-cli.js config --show
 ```
 
+Settings are saved to `.badge-cli-config.json` in the current directory with owner-only permissions. The file holds your API key, so never commit it; it is listed in `.gitignore`.
+
 ### Domain Validation
 
 #### `validate <url>`

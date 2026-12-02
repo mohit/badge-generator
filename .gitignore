@@ -6,6 +6,7 @@ node_modules/
 .env.local
 .env.*.local
 .env.test
+.badge-cli-config.json
 
 # Cryptographic keys (use environment variables in production)
 *.pem
